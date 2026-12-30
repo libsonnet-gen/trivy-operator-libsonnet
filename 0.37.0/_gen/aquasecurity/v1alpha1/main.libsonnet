@@ -1,0 +1,16 @@
+{
+  local d = (import 'doc-util/main.libsonnet'),
+  '#':: d.pkg(name='v1alpha1', url='', help=''),
+  clusterComplianceReport: (import 'clusterComplianceReport.libsonnet'),
+  clusterConfigAuditReport: (import 'clusterConfigAuditReport.libsonnet'),
+  clusterInfraAssessmentReport: (import 'clusterInfraAssessmentReport.libsonnet'),
+  clusterRbacAssessmentReport: (import 'clusterRbacAssessmentReport.libsonnet'),
+  clusterSbomReport: (import 'clusterSbomReport.libsonnet'),
+  clusterVulnerabilityReport: (import 'clusterVulnerabilityReport.libsonnet'),
+  configAuditReport: (import 'configAuditReport.libsonnet'),
+  exposedSecretReport: (import 'exposedSecretReport.libsonnet'),
+  infraAssessmentReport: (import 'infraAssessmentReport.libsonnet'),
+  rbacAssessmentReport: (import 'rbacAssessmentReport.libsonnet'),
+  sbomReport: (import 'sbomReport.libsonnet'),
+  vulnerabilityReport: (import 'vulnerabilityReport.libsonnet'),
+}
